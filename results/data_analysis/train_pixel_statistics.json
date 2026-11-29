@@ -1,0 +1,8 @@
+{
+  "split": "train",
+  "images": 28709,
+  "pixel_count": 66145536,
+  "mean": 0.5077385762067336,
+  "std": 0.25507758079063014,
+  "transform_before_statistics": "Grayscale(1) + ToTensor()"
+}

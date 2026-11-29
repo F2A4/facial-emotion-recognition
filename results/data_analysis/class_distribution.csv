@@ -1,0 +1,8 @@
+class,test,train,total
+angry,958,3995,4953
+disgust,111,436,547
+fear,1024,4097,5121
+happy,1774,7215,8989
+neutral,1233,4965,6198
+sad,1247,4830,6077
+surprise,831,3171,4002

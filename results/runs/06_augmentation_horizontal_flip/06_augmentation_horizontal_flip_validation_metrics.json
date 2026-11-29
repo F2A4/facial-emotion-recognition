@@ -1,0 +1,11 @@
+{
+  "experiment": "06_augmentation_horizontal_flip",
+  "split": "validation",
+  "device": "mps",
+  "normalization": "train_statistics",
+  "samples": 5742,
+  "accuracy": 0.5813305468477882,
+  "macro_precision": 0.5663339682901524,
+  "macro_recall": 0.539633332598414,
+  "macro_f1": 0.548403207997491
+}

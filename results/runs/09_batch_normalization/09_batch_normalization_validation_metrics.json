@@ -1,0 +1,13 @@
+{
+  "experiment": "09_batch_normalization",
+  "split": "validation",
+  "device": "mps",
+  "normalization": "train_statistics",
+  "dropout_probability": 0.0,
+  "batch_normalization": true,
+  "samples": 5742,
+  "accuracy": 0.5914315569487983,
+  "macro_precision": 0.5702021118521979,
+  "macro_recall": 0.5340179137057312,
+  "macro_f1": 0.5467338629684172
+}

@@ -1,0 +1,11 @@
+{
+  "experiment": "05_normalization",
+  "split": "validation",
+  "device": "mps",
+  "normalization": "train_statistics",
+  "samples": 5742,
+  "accuracy": 0.5687913618948102,
+  "macro_precision": 0.5786309842358197,
+  "macro_recall": 0.512759506361763,
+  "macro_f1": 0.5256192268942425
+}

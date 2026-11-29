@@ -1,0 +1,12 @@
+{
+  "experiment": "08_dropout_p010",
+  "split": "validation",
+  "device": "mps",
+  "normalization": "train_statistics",
+  "dropout_probability": 0.1,
+  "samples": 5742,
+  "accuracy": 0.5790665273423894,
+  "macro_precision": 0.5604955874036255,
+  "macro_recall": 0.5220507043083805,
+  "macro_f1": 0.531589062434028
+}

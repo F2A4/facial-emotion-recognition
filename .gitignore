@@ -1,0 +1,30 @@
+# Lokale Arbeitsanweisungen und Lernübungen
+AGENTS.md
+learning/
+
+# Python und lokale Konfiguration
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Datensatz und persönliche Demo-Aufnahmen
+data/raw/
+data/processed/
+results/app_demo/
+*.mp4
+*.mov
+*.webm
+
+# Modellgewichte: nur das finale Modell veröffentlichen
+models/**/*.pth
+!models/runs/12_final_batch_normalization/12_final_batch_normalization_best.pth
+
+# Beispielbilder enthalten Datensatzfotos
+results/data_analysis/sample_images.png

@@ -1,0 +1,10 @@
+{
+  "experiment": "02_baseline_mps",
+  "split": "validation",
+  "device": "mps",
+  "samples": 5742,
+  "accuracy": 0.5355276907001045,
+  "macro_precision": 0.498228168035729,
+  "macro_recall": 0.45831618490842746,
+  "macro_f1": 0.45108324185435705
+}

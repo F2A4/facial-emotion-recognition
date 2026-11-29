@@ -1,0 +1,10 @@
+{
+  "experiment": "04_baseline_15_epochs",
+  "split": "validation",
+  "device": "mps",
+  "samples": 5742,
+  "accuracy": 0.5586903517938001,
+  "macro_precision": 0.5429313642954967,
+  "macro_recall": 0.499034105378489,
+  "macro_f1": 0.5063305868187994
+}

@@ -1,0 +1,10 @@
+{
+  "experiment": "03_weighted_loss",
+  "split": "validation",
+  "device": "mps",
+  "samples": 5742,
+  "accuracy": 0.46325322187391155,
+  "macro_precision": 0.4167388284991919,
+  "macro_recall": 0.455201543862719,
+  "macro_f1": 0.4029170209734723
+}

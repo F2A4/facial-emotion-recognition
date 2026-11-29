@@ -1,0 +1,13 @@
+{
+  "experiment": "10_repeat_run06_seed43",
+  "split": "validation",
+  "device": "mps",
+  "normalization": "train_statistics",
+  "dropout_probability": 0.0,
+  "batch_normalization": false,
+  "samples": 5742,
+  "accuracy": 0.5747126436781609,
+  "macro_precision": 0.5474719564606901,
+  "macro_recall": 0.5282055794416985,
+  "macro_f1": 0.534614481980028
+}
